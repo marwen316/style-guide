@@ -1,0 +1,2 @@
+# Render deployment
+Create a PostgreSQL database and Docker web service linked to this repository. Set DATABASE_JDBC_URL to jdbc:postgresql://HOST:5432/DB, DATABASE_USER and DATABASE_PASSWORD using private environment variables. Set COOKIE_SECURE=true. Health check /api/health. Set OPENAI_API_KEY only after privacy and cost controls are reviewed. Catalog and trends files must be supplied separately. The Docker build has not yet been verified. Do not deploy real user data before security testing.
